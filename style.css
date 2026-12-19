@@ -1,0 +1,114 @@
+/* Couleurs du site */
+:root {
+  --fond: #f2f5f2;
+  --texte: #26332d;
+  --gris: #66746c;
+  --vert: #5b8a72;
+  --trait: #d5ded8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Contenu centré */
+.entete, main, footer {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* En-tête */
+.entete {
+  padding-top: 70px;
+  padding-bottom: 40px;
+}
+
+.entete h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0 0 5px;
+}
+
+.entete p {
+  color: var(--gris);
+  font-size: 1.2rem;
+  margin: 0 0 25px;
+}
+
+/* Boutons */
+.bouton {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  background: var(--vert);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid var(--vert);
+  border-radius: 6px;
+}
+
+.bouton-clair {
+  background: transparent;
+  color: var(--vert);
+}
+
+.bouton:hover {
+  opacity: 0.85;
+}
+
+/* Sections */
+section {
+  padding: 30px 0;
+  border-top: 1px solid var(--trait);
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 0 0 10px;
+  color: var(--vert);
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin: 0 0 5px;
+}
+
+a {
+  color: var(--vert);
+}
+
+/* Projets */
+.projet {
+  margin-bottom: 25px;
+  padding-left: 15px;
+  border-left: 4px solid var(--vert);
+}
+
+.projet p {
+  margin: 0 0 5px;
+}
+
+.outils {
+  color: var(--gris);
+  font-size: 0.9rem;
+}
+
+/* Pied de page */
+footer {
+  padding-top: 20px;
+  padding-bottom: 40px;
+  color: var(--gris);
+  font-size: 0.9rem;
+}
